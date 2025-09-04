@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./style/output.css" rel="stylesheet" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Viatours</title>
+  </head>
+  <body class="mb-8">
+    <header
+      class="flex max-w-7xl mx-auto justify-between items-center py-6 px-4 lg:gap-32 flex-wrap"
+    >
+      <div class="flex items-center gap-4 lg:gap-20">
+        <img
+          src="./images/logo_image.svg"
+          alt="Logo Image"
+          class="w-32 lg:w-42 h-auto"
+        />
+        <p class="font-inter font-normal text-sm text-gray-500 hidden md:block">
+          Search destinations or activities
+        </p>
+      </div>
+      <div class="flex items-center gap-4 lg:gap-14">
+        <ul
+          class="hidden md:flex gap-4 lg:gap-14 text-slate-900 text-sm font-normal"
+        >
+          <li>Destinations</li>
+          <li>Activities</li>
+          <li>USD</li>
+          <li>Sign up</li>
+        </ul>
+        <button
+          class="bg-orange-500 cursor-pointer text-white px-6 py-3 rounded-full font-medium text-sm flex justify-center items-center hover:bg-orange-600 transition-all duration-200"
+        >
+          Log in
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section>
+        <div
+          class="bg-[url('../images/beach_image.png')] bg-cover bg-center min-h-screen relative"
+        >
+          <div
+            class="relative z-10 flex flex-col items-center justify-center min-h-screen text-white px-4"
+          >
+            <h2
+              class="font-montserrat font-extrabold text-3xl sm:text-4xl md:text-5xl lg:text-7xl leading-tight text-center mb-12 lg:mb-32 max-w-4xl"
+            >
+              Начни путешествие прямо сейчас!
+            </h2>
+            <div
+              class="bg-white/50 w-full max-w-4xl p-3 rounded-xl flex flex-col lg:flex-row justify-between items-center gap-4 lg:gap-0 text-black"
+            >
+              <div class="flex gap-10 flex-wrap items-center">
+                <div class="flex gap-3 items-center">
+                  <div
+                    class="border border-gray-200 w-12 h-12 rounded-xl"
+                  ></div>
+                  <div>
+                    <h5 class="font-inter font-medium text-sm text-slate-900">
+                      Where
+                    </h5>
+                    <p class="font-inter text-gray-500 font-normal text-xs">
+                      Search destinations
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-3 items-center">
+                  <div
+                    class="border border-gray-200 w-12 h-12 rounded-xl"
+                  ></div>
+                  <div>
+                    <h5 class="font-inter font-medium text-sm text-slate-900">
+                      When
+                    </h5>
+                    <p class="font-inter text-black font-normal text-xs">
+                      February 05 ~ March 14
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-3 items-center">
+                  <div
+                    class="border border-gray-200 w-12 h-12 rounded-xl"
+                  ></div>
+                  <div>
+                    <h5 class="font-inter font-medium text-sm text-slate-900">
+                      Tour Type
+                    </h5>
+                    <p class="font-inter text-gray-500 font-normal text-xs">
+                      All tour
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="bg-orange-500 cursor-pointer px-8 py-4 rounded-xl text-white flex justify-center items-center font-medium text-sm font-inter hover:bg-orange-600 transition-all duration-200"
+              >
+                Search
+              </button>
+            </div>
+          </div>
+          <img
+            src="./images/shape_of_beach.png"
+            class="absolute bottom-0 left-0 w-full h-auto"
+          />
+        </div>
+      </section>
+
+      <!-- Why Choose Section -->
+      <section>
+        <div class="max-w-6xl mx-auto mt-20 lg:mt-32 flex flex-col gap-10 px-4">
+          <h2 class="text-slate-900 font-inter font-bold text-2xl lg:text-3xl">
+            Why choose Tourz
+          </h2>
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-20"
+          >
+            <div
+              class="flex flex-col items-center lg:items-start text-center lg:text-left transform transition-transform duration-300 hover:-translate-y-4 hover:-translate-x-2"
+            >
+              <img src="./images/money_icon.svg" alt="Money Icon" />
+              <h3 class="mt-8 text-slate-900 font-inter font-medium text-lg">
+                Ultimate flexibility
+              </h3>
+              <p
+                class="text-slate-900 font-inter font-normal text-sm leading-7 mt-4 max-w-xs"
+              >
+                You're in control, with free cancellation and payment options to
+                satisfy any plan or budget.
+              </p>
+            </div>
+            <div
+              class="flex flex-col items-center lg:items-start text-center lg:text-left transform transition-transform duration-300 hover:-translate-y-4 hover:-translate-x-2"
+            >
+              <img src="./images/balloon_icon.svg" alt="Balloon Icon" />
+              <h3 class="mt-8 text-slate-900 font-inter font-medium text-lg">
+                Memorable experiences
+              </h3>
+              <p
+                class="text-slate-900 font-inter font-normal text-sm leading-7 mt-4 max-w-xs"
+              >
+                Browse and book tours and activities so incredible, you'll want
+                to tell your friends.
+              </p>
+            </div>
+            <div
+              class="flex flex-col items-center lg:items-start text-center lg:text-left transform transition-transform duration-300 hover:-translate-y-4 hover:-translate-x-2"
+            >
+              <img src="./images/diamond_icon.svg" alt="Diamond Icon" />
+              <h3 class="mt-8 text-slate-900 font-inter font-medium text-lg">
+                Quality at our core
+              </h3>
+              <p
+                class="text-slate-900 font-inter font-normal text-sm leading-7 mt-4 max-w-xs"
+              >
+                High-quality standards. Millions of reviews. A tourz company.
+              </p>
+            </div>
+            <div
+              class="flex flex-col items-center lg:items-start text-center lg:text-left transform transition-transform duration-300 hover:-translate-y-4 hover:-translate-x-2"
+            >
+              <img src="./images/medal_icon.svg" alt="Medal Icon" />
+              <h3 class="mt-8 text-slate-900 font-inter font-medium text-lg">
+                Award-winning support
+              </h3>
+              <p
+                class="text-slate-900 font-inter font-normal text-sm leading-7 mt-4 max-w-xs"
+              >
+                New price? New plan? No problem. We're here to help, 24/7.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trending Destinations -->
+        <div class="max-w-6xl mx-auto mt-20 lg:mt-32 flex flex-col gap-10 px-4">
+          <div class="flex justify-between items-center">
+            <h2
+              class="text-slate-900 font-inter font-bold text-2xl lg:text-3xl"
+            >
+              Trending destinations
+            </h2>
+            <span
+              class="text-slate-900 font-normal text-sm font-inter cursor-pointer"
+            >
+              <a href="#">See all</a>
+            </span>
+          </div>
+          <div
+            class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-6 lg:gap-8"
+          >
+            <div
+              class="flex flex-col items-center rounded-xl transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg animate-float"
+            >
+              <img
+                src="./images/paris_image.svg"
+                alt="Paris"
+                class="w-full h-auto"
+              />
+              <h3 class="font-inter font-medium text-sm mt-5 text-slate-900">
+                Paris
+              </h3>
+              <span class="font-inter font-normal text-xs text-slate-900"
+                >100+ Tours</span
+              >
+            </div>
+            <div
+              class="flex flex-col items-center rounded-xl transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg animate-float"
+            >
+              <img
+                src="./images/singapore_image.svg"
+                alt="Singapore"
+                class="w-full h-auto"
+              />
+              <h3 class="font-inter font-medium text-sm mt-5 text-slate-900">
+                Singapore
+              </h3>
+              <span class="font-inter font-normal text-xs text-slate-900"
+                >300+ Tours</span
+              >
+            </div>
+            <div
+              class="flex flex-col items-center rounded-xl transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg animate-float"
+            >
+              <img
+                src="./images/roma_image.svg"
+                alt="Roma"
+                class="w-full h-auto"
+              />
+              <h3 class="font-inter font-medium text-sm mt-5 text-slate-900">
+                Roma
+              </h3>
+              <span class="font-inter font-normal text-xs text-slate-900"
+                >400+ Tours</span
+              >
+            </div>
+            <div
+              class="flex flex-col items-center rounded-xl transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg animate-float"
+            >
+              <img
+                src="./images/bangkok_image.svg"
+                alt="Bangkok"
+                class="w-full h-auto"
+              />
+              <h3 class="font-inter font-medium text-sm mt-5 text-slate-900">
+                Bangkok
+              </h3>
+              <span class="font-inter font-normal text-xs text-slate-900"
+                >100+ Tours</span
+              >
+            </div>
+            <div
+              class="flex flex-col items-center rounded-xl transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg animate-float"
+            >
+              <img
+                src="./images/bali_image.svg"
+                alt="Bali"
+                class="w-full h-auto"
+              />
+              <h3 class="font-inter font-medium text-sm mt-5 text-slate-900">
+                Bali
+              </h3>
+              <span class="font-inter font-normal text-xs text-slate-900"
+                >600+ Tours</span
+              >
+            </div>
+            <div
+              class="flex flex-col items-center rounded-xl transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg animate-float"
+            >
+              <img
+                src="./images/phuket_image.svg"
+                alt="Phuket"
+                class="w-full h-auto"
+              />
+              <h3 class="font-inter font-medium text-sm mt-5 text-slate-900">
+                Phuket
+              </h3>
+              <span class="font-inter font-normal text-xs text-slate-900"
+                >200+ Tours</span
+              >
+            </div>
+            <div
+              class="flex flex-col items-center rounded-xl transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg animate-float"
+            >
+              <img
+                src="./images/tokyo_image.svg"
+                alt="Tokyo"
+                class="w-full h-auto"
+              />
+              <h3 class="font-inter font-medium text-sm mt-5 text-slate-900">
+                Tokyo
+              </h3>
+              <span class="font-inter font-normal text-xs text-slate-900"
+                >700+ Tours</span
+              >
+            </div>
+            <div
+              class="flex flex-col items-center rounded-xl transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-lg animate-float"
+            >
+              <img
+                src="./images/cappadocia_image.svg"
+                alt="Cappadocia"
+                class="w-full h-auto"
+              />
+              <h3 class="font-inter font-medium text-sm mt-5 text-slate-900">
+                Cappadocia
+              </h3>
+              <span class="font-inter font-normal text-xs text-slate-900"
+                >900+ Tours</span
+              >
+            </div>
+          </div>
+          <div class="flex justify-center gap-2 mx-auto mt-20 items-center">
+            <div class="w-5 h-2 rounded-full bg-slate-900"></div>
+            <div class="w-2 h-2 rounded-full bg-slate-900"></div>
+            <div class="w-2 h-2 rounded-full bg-slate-900"></div>
+            <div class="w-2 h-2 rounded-full bg-slate-900"></div>
+            <div class="w-2 h-2 rounded-full bg-slate-900"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Tours Section -->
+      <section>
+        <div class="max-w-6xl mx-auto mt-20 lg:mt-32 flex flex-col gap-10 px-4">
+          <div class="flex justify-between items-center">
+            <h2
+              class="text-slate-900 font-inter font-bold text-2xl lg:text-3xl"
+            >
+              Find Popular Tours
+            </h2>
+            <span
+              class="text-slate-900 font-normal text-sm font-inter cursor-pointer"
+            >
+              <a href="#">See all</a>
+            </span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="border border-gray-200 rounded-xl p-3">
+              <img
+                src="./images/moto-card.png"
+                alt="Moto Tour"
+                class="w-full h-auto rounded-lg"
+              />
+              <div class="p-4">
+                <span
+                  class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                  >Paris, France</span
+                >
+                <h3
+                  class="font-inter font-medium text-base text-slate-900 mb-2"
+                >
+                  Centipede Tour - Guided Arizona Desert Tour by ATV
+                </h3>
+                <span
+                  class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                  >4.8 (243)</span
+                >
+                <div
+                  class="border-t border-gray-200 flex justify-between items-center pt-3"
+                >
+                  <span class="font-inter font-normal text-xs text-slate-900"
+                    >4 days</span
+                  >
+                  <p class="font-inter font-normal text-xs text-slate-900">
+                    From
+                    <span class="font-inter font-medium text-sm text-slate-900"
+                      >$189.25</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="border border-gray-200 rounded-xl p-3">
+              <img
+                src="./images/lang_card.png"
+                alt="Snorkeling Tour"
+                class="w-full h-auto rounded-lg"
+              />
+              <div class="p-4">
+                <span
+                  class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                  >New York, USA</span
+                >
+                <h3
+                  class="font-inter font-medium text-base text-slate-900 mb-2"
+                >
+                  Molokini and Turtle Town Snorkeling Adventure Aboard
+                </h3>
+                <span
+                  class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                  >4.8 (243)</span
+                >
+                <div
+                  class="border-t border-gray-200 flex justify-between items-center pt-3"
+                >
+                  <span class="font-inter font-normal text-xs text-slate-900"
+                    >4 days</span
+                  >
+                  <p class="font-inter font-normal text-xs text-slate-900">
+                    From
+                    <span class="font-inter font-medium text-sm text-slate-900"
+                      >$225</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="border border-gray-200 rounded-xl p-3">
+              <img
+                src="./images/abbey_card.png"
+                alt="Westminster Tour"
+                class="w-full h-auto rounded-lg"
+              />
+              <div class="p-4">
+                <span
+                  class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                  >London, UK</span
+                >
+                <h3
+                  class="font-inter font-medium text-base text-slate-900 mb-2"
+                >
+                  Westminster Walking Tour & Westminster Abbey Entry
+                </h3>
+                <span
+                  class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                  >4.8 (243)</span
+                >
+                <div
+                  class="border-t border-gray-200 flex justify-between items-center pt-3"
+                >
+                  <span class="font-inter font-normal text-xs text-slate-900"
+                    >4 days</span
+                  >
+                  <p class="font-inter font-normal text-xs text-slate-900">
+                    From
+                    <span class="font-inter font-medium text-sm text-slate-900"
+                      >$943</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="border border-gray-200 rounded-xl p-3">
+              <img
+                src="./images/island_card.png"
+                alt="Island Tour"
+                class="w-full h-auto rounded-lg"
+              />
+              <div class="p-4">
+                <span
+                  class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                  >New York, USA</span
+                >
+                <h3
+                  class="font-inter font-medium text-base text-slate-900 mb-2"
+                >
+                  All Inclusive Ultimate Circle Island Day Tour with Lunch
+                </h3>
+                <span
+                  class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                  >4.8 (243)</span
+                >
+                <div
+                  class="border-t border-gray-200 flex justify-between items-center pt-3"
+                >
+                  <span class="font-inter font-normal text-xs text-slate-900"
+                    >4 days</span
+                  >
+                  <p class="font-inter font-normal text-xs text-slate-900">
+                    From
+                    <span class="font-inter font-medium text-sm text-slate-900"
+                      >$771</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="border border-gray-200 rounded-xl p-3">
+              <img
+                src="./images/space_card.png"
+                alt="Space Center"
+                class="w-full h-auto rounded-lg"
+              />
+              <div class="p-4">
+                <span
+                  class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                  >Paris, France</span
+                >
+                <h3
+                  class="font-inter font-medium text-base text-slate-900 mb-2"
+                >
+                  Space Center Houston Admission Ticket
+                </h3>
+                <span
+                  class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                  >4.8 (243)</span
+                >
+                <div
+                  class="border-t border-gray-200 flex justify-between items-center pt-3"
+                >
+                  <span class="font-inter font-normal text-xs text-slate-900"
+                    >4 days</span
+                  >
+                  <p class="font-inter font-normal text-xs text-slate-900">
+                    From
+                    <span class="font-inter font-medium text-sm text-slate-900"
+                      >$189.25</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="border border-gray-200 rounded-xl p-3">
+              <img
+                src="./images/kayak_card.png"
+                alt="Kayak Tour"
+                class="w-full h-auto rounded-lg"
+              />
+              <div class="p-4">
+                <span
+                  class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                  >New York, USA</span
+                >
+                <h3
+                  class="font-inter font-medium text-base text-slate-900 mb-2"
+                >
+                  Clear Kayak Tour of Shell Key Preserve and Tampa Bay Area
+                </h3>
+                <span
+                  class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                  >4.8 (243)</span
+                >
+                <div
+                  class="border-t border-gray-200 flex justify-between items-center pt-3"
+                >
+                  <span class="font-inter font-normal text-xs text-slate-900"
+                    >4 days</span
+                  >
+                  <p class="font-inter font-normal text-xs text-slate-900">
+                    From
+                    <span class="font-inter font-medium text-sm text-slate-900"
+                      >$225</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="border border-gray-200 rounded-xl p-3">
+              <img
+                src="./images/salem_card.png"
+                alt="Salem Tour"
+                class="w-full h-auto rounded-lg"
+              />
+              <div class="p-4">
+                <span
+                  class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                  >London, UK</span
+                >
+                <h3
+                  class="font-inter font-medium text-base text-slate-900 mb-2"
+                >
+                  History and Hauntings of Salem Guided Walking Tour
+                </h3>
+                <span
+                  class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                  >4.8 (243)</span
+                >
+                <div
+                  class="border-t border-gray-200 flex justify-between items-center pt-3"
+                >
+                  <span class="font-inter font-normal text-xs text-slate-900"
+                    >4 days</span
+                  >
+                  <p class="font-inter font-normal text-xs text-slate-900">
+                    From
+                    <span class="font-inter font-medium text-sm text-slate-900"
+                      >$943</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="border border-gray-200 rounded-xl p-3">
+              <img
+                src="./images/mauna_card.png"
+                alt="Mauna Kea Tour"
+                class="w-full h-auto rounded-lg"
+              />
+              <div class="p-4">
+                <span
+                  class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                  >New York, USA</span
+                >
+                <h3
+                  class="font-inter font-medium text-base text-slate-900 mb-2"
+                >
+                  Mauna Kea Summit Sunset and Stars Free Astro Photos Hilo Kona
+                  Waikoloa Pick Up
+                </h3>
+                <span
+                  class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                  >4.8 (243)</span
+                >
+                <div
+                  class="border-t border-gray-200 flex justify-between items-center pt-3"
+                >
+                  <span class="font-inter font-normal text-xs text-slate-900"
+                    >4 days</span
+                  >
+                  <p class="font-inter font-normal text-xs text-slate-900">
+                    From
+                    <span class="font-inter font-medium text-sm text-slate-900"
+                      >$771</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section>
+        <div
+          class="flex flex-col lg:flex-row justify-between items-center mt-20 lg:mt-28 px-4 lg:px-32 max-w-7xl mx-auto gap-[292px]"
+        >
+          <div class="text-slate-900 text-center lg:text-left">
+            <p
+              class="font-inter font-bold text-2xl lg:text-4xl leading-tight max-w-md mb-4"
+            >
+              Grab up to <span class="text-orange-600">35% off</span> on your
+              favorite Destination
+            </p>
+            <p class="font-inter font-normal text-sm mb-8">
+              Limited time offer, don't miss the opportunity
+            </p>
+            <button
+              class="text-white bg-orange-500 font-inter font-medium text-sm py-4 px-9 rounded-xl cursor-pointer hover:bg-orange-600 transition-all duration-200"
+            >
+              Book Now
+            </button>
+          </div>
+          <div class="flex relative overflow-hidden">
+            <img
+              src="./images/shape_of_heroImage.svg"
+              class="absolute left-0 top-0"
+            />
+            <img src="./images/Hero_image.svg" alt="Hero Image" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular things to do section -->
+      <section class="max-w-6xl mx-auto mt-28 p-[15px]">
+        <!-- Title -->
+        <div class="flex justify-between items-center mb-10">
+          <h3 class="text-[#05073C ] font-inter font-bold text-2xl lg:text-3xl">
+            Popular things to do
+          </h3>
+          <span
+            class="text-slate-900 font-normal text-sm font-inter cursor-pointer"
+          >
+            <a href="#">See all</a>
+          </span>
+        </div>
+
+        <!-- Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-9 gap-6">
+          <!-- Chap ustun -->
+          <div class="flex flex-col md:col-span-2 h-full gap-[30px]">
+            <div
+              class="h-[240px] overflow-hidden rounded-xl transform transition-transform duration-300 hover:-translate-y-2"
+            >
+              <img
+                src="./images/cruisess.svg"
+                class="w-full h-full object-cover object-left"
+                alt="Cruises image"
+              />
+            </div>
+            <div
+              class="h-[240px] overflow-hidden rounded-xl transform transition-transform duration-300 hover:-translate-y-2"
+            >
+              <img
+                src="./images/museum.svg"
+                class="w-full h-full object-cover object-left"
+                alt="Museum Tour image"
+              />
+            </div>
+          </div>
+
+          <!-- Markazdagi katta rasm -->
+          <div
+            class="md:col-span-3 overflow-hidden rounded-2xl h-[510px] w-full transform transition-transform duration-300 hover:-translate-y-2"
+          >
+            <img
+              src="./images/tours.svg"
+              class="w-full h-full object-cover object-left"
+              alt="Beach Tours image"
+            />
+          </div>
+
+          <!-- O‘ng ustun -->
+          <div class="flex flex-col gap-[30px] md:col-span-4">
+            <div
+              class="relative rounded-2xl overflow-hidden h-[240px] w-full transform transition-transform duration-300 hover:-translate-y-2"
+            >
+              <img
+                src="./images/city_tours.svg"
+                alt="City Tours image"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 flex items-end p-4">
+                <span class="text-white font-semibold">City Tours</span>
+              </div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+              <div
+                class="relative h-[240px] w-full rounded-2xl overflow-hidden transform transition-transform duration-300 hover:-translate-y-2"
+              >
+                <img
+                  src="./images/food.svg"
+                  class="w-full h-full object-cover"
+                  alt="Food image"
+                />
+                <div class="absolute inset-0 flex items-end p-3">
+                  <span class="text-white font-semibold">Food</span>
+                </div>
+              </div>
+              <div
+                class="h-[240px] w-full rounded-2xl overflow-hidden md:col-span-2 transform transition-transform duration-300 hover:-translate-y-2"
+              >
+                <img
+                  src="./images/hiking.svg"
+                  alt="Hiking image"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Top Trendding Section -->
+      <section>
+        <div
+          class="max-w-[1530px] mx-auto mt-20 lg:mt-32 bg-[#F5F5F5] px-[105px] py-[115px] rounded-xl"
+        >
+          <div class="max-w-6xl mx-auto flex flex-col gap-10 px-4">
+            <div class="flex justify-between items-center">
+              <h2
+                class="text-slate-900 font-inter font-bold text-2xl lg:text-3xl"
+              >
+                Top Trending
+              </h2>
+              <span
+                class="text-slate-900 font-normal text-sm font-inter cursor-pointer"
+              >
+                <a href="#">See all</a>
+              </span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div
+                class="border border-gray-200 rounded-xl max-w-[300px] p-[11px]"
+              >
+                <img
+                  src="./images/moto-card.png"
+                  alt="Moto Tour"
+                  class="w-full h-auto rounded-lg"
+                />
+                <div class="p-4">
+                  <span
+                    class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                    >Paris, France</span
+                  >
+                  <h3
+                    class="font-inter font-medium text-[15px] text-slate-900 mb-2"
+                  >
+                    Centipede Tour - Guided Arizona Desert Tour by ATV
+                  </h3>
+                  <span
+                    class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                    >4.8 (243)</span
+                  >
+                  <div
+                    class="border-t border-gray-200 flex justify-between items-center pt-3"
+                  >
+                    <span class="font-inter font-normal text-xs text-slate-900"
+                      >4 days</span
+                    >
+                    <p class="font-inter font-normal text-xs text-slate-900">
+                      From
+                      <span
+                        class="font-inter font-medium text-sm text-slate-900"
+                        >$189.25</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="border border-gray-200 rounded-xl max-w-[300px] p-[11px]"
+              >
+                <img
+                  src="./images/lang_card.png"
+                  alt="Snorkeling Tour"
+                  class="w-full h-auto rounded-lg"
+                />
+                <div class="p-4">
+                  <span
+                    class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                    >New York, USA</span
+                  >
+                  <h3
+                    class="font-inter font-medium text-base text-slate-900 mb-2"
+                  >
+                    Molokini and Turtle Town Snorkeling Adventure Aboard
+                  </h3>
+                  <span
+                    class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                    >4.8 (243)</span
+                  >
+                  <div
+                    class="border-t border-gray-200 flex justify-between items-center pt-3"
+                  >
+                    <span class="font-inter font-normal text-xs text-slate-900"
+                      >4 days</span
+                    >
+                    <p class="font-inter font-normal text-xs text-slate-900">
+                      From
+                      <span
+                        class="font-inter font-medium text-sm text-slate-900"
+                        >$225</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="border border-gray-200 rounded-xl max-w-[300px] p-[11px]"
+              >
+                <img
+                  src="./images/abbey_card.png"
+                  alt="Westminster Tour"
+                  class="w-full h-auto rounded-lg"
+                />
+                <div class="p-4">
+                  <span
+                    class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                    >London, UK</span
+                  >
+                  <h3
+                    class="font-inter font-medium text-base text-slate-900 mb-2"
+                  >
+                    Westminster Walking Tour & Westminster Abbey Entry
+                  </h3>
+                  <span
+                    class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                    >4.8 (243)</span
+                  >
+                  <div
+                    class="border-t border-gray-200 flex justify-between items-center pt-3"
+                  >
+                    <span class="font-inter font-normal text-xs text-slate-900"
+                      >4 days</span
+                    >
+                    <p class="font-inter font-normal text-xs text-slate-900">
+                      From
+                      <span
+                        class="font-inter font-medium text-sm text-slate-900"
+                        >$943</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="border border-gray-200 rounded-xl max-w-[300px] p-[11px]"
+              >
+                <img
+                  src="./images/island_card.png"
+                  alt="Island Tour"
+                  class="w-full h-auto rounded-lg"
+                />
+                <div class="p-4">
+                  <span
+                    class="font-inter font-normal text-xs text-gray-500 block text-center mb-2"
+                    >New York, USA</span
+                  >
+                  <h3
+                    class="font-inter font-medium text-base text-slate-900 mb-2"
+                  >
+                    All Inclusive Ultimate Circle Island Day Tour with Lunch
+                  </h3>
+                  <span
+                    class="font-inter font-normal text-xs text-slate-900 block text-center mb-4"
+                    >4.8 (243)</span
+                  >
+                  <div
+                    class="border-t border-gray-200 flex justify-between items-center pt-3"
+                  >
+                    <span class="font-inter font-normal text-xs text-slate-900"
+                      >4 days</span
+                    >
+                    <p class="font-inter font-normal text-xs text-slate-900">
+                      From
+                      <span
+                        class="font-inter font-medium text-sm text-slate-900"
+                        >$771</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews section -->
+      <section
+        class="bg-[url('../images/Frame.svg')] bg-cover bg-center w-full min-h-[871px] px-4 sm:px-8 md:px-16 lg:px-[300px] pt-[120px] pb-[140]"
+      >
+        <div
+          class="max-w-6xl mx-auto flex flex-col justify-center items-center"
+        >
+          <h2 class="font-bold text-[#05073C] text-[29px] mb-14">
+            Customer Reviews
+          </h2>
+          <div
+            class="max-w-[630px] mx-auto flex flex-col justify-center items-center"
+          >
+            <div class="relative p-2 mb-14">
+              <img src="./images/user_image.svg" alt="User Image" />
+              <span
+                class="absolute flex justify-center items-center top-0 left-0 w-11 h-11 rounded-full bg-[#EB662B]"
+                ><img src="./images/user_noti.svg"
+              /></span>
+            </div>
+            <p class="font-inter font-medium text-[17px] text-[#EB662B] mb-6">
+              Excellent Service!
+            </p>
+            <p
+              class="font-inter font-medium text-[20px] text-[#05073C] text-center max-w-[604px] mb-7"
+            >
+              I had an amazing experience with this company. The service was
+              top-notch, and the staff was incredibly friendly. I highly
+              recommend them!
+            </p>
+            <div class="flex flex-col items-center">
+              <span class="font-inter font-medium text-[15px] text-[#05073C]"
+                >John Smith</span
+              >
+              <span
+                class="font-inter font-normal text-[14px] text-[#05073C] mb-[77px]"
+                >Traveler</span
+              >
+            </div>
+            <div class="flex justify-center gap-2 mx-auto items-center">
+              <span class="w-[18px] h-1.5 rounded-3xl bg-[#05073C]"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-[#05073C]"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-[#05073C]"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-[#05073C]"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-[#05073C]"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section
+        class="max-w-[1530px] min-h-[514px] bg-[url('../images/hero_abstract_image.svg')] bg-cover bg-center mx-auto mt-20 lg:mt-32 rounded-xl flex flex-col lg:flex-row justify-around items-center pt-4"
+      >
+        <div
+          class="text-center lg:text-start flex flex-col justify-center items-center lg:items-start"
+        >
+          <p
+            class="font-inter font-bold text-[40px] leading-[52px] text-white max-w-[365px] mb-3"
+          >
+            Get 5% off your 1st app booking
+          </p>
+          <p
+            class="font-inter font-normal text-sm leading-[28px] max-w-[313px] mb-[44px] text-white"
+          >
+            Booking's better on the app. Use promo code "TourBooking" to save!
+          </p>
+          <p class="font-inter font-normal text-[17px] text-white">
+            Get a magic link sent to your email
+          </p>
+          <form class="flex flex-col sm:flex-row gap-2 items-center mt-2">
+            <input
+              type="text"
+              placeholder="Email"
+              class="w-[350px] h-[60px] p-4 rounded-[12px] text-sm bg-white focus:outline-none"
+            />
+            <button
+              class="w-[107px] h-[60px] shrink-0 bg-white text-[#4A43C4] font-inter font-medium text-[14px] rounded-[12px] cursor-pointer hover:bg-gray-200 transition-all duration-200"
+            >
+              Send
+            </button>
+          </form>
+        </div>
+        <div>
+          <img src="./images/hero_abstract_phones.png" alt="Phones png Image" />
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+  </body>
+</html>
